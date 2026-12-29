@@ -69,24 +69,19 @@ article,section{scroll-margin-top:66px}html{scroll-padding-top:0}
 .done[aria-pressed=true]{background:var(--sun)}
 summary:hover,.heat a:hover,#toc a:hover{color:var(--key)}
 td:first-child{word-break:keep-all}
-@media(min-width:1000px){
-.shell{display:grid;grid-template-columns:236px minmax(0,1fr)}
-nav{position:sticky;top:0;height:100vh;overflow-y:auto;flex-direction:column;align-items:stretch;border:0;padding:18px 12px;gap:8px}
-nav select{display:none}#toc,#prog{display:block}#prog{font-size:14px;margin:2px 4px}
-#prog progress{display:block;width:100%;height:8px;margin-top:4px;accent-color:light-dark(#5f7688,#8ba3b5)}
-nav button{justify-content:center;flex:none}
-#toc a{min-height:32px;padding:4px 8px;font-size:14px;font-weight:400;line-height:1.35}#toc a.h{font-weight:700;margin-top:8px}
-#toc a.now{background:var(--bg);font-weight:700;box-shadow:inset 3px 0 var(--key)}#toc a.ok::after{content:"✓";margin-left:auto;color:var(--key)}
-article,section{scroll-margin-top:12px}}
+.shell{max-width:1080px}nav{box-shadow:0 0 0 100vmax var(--nav);clip-path:inset(0 -100vmax)}.hero{padding-inline:max(16px,calc((100vw - 1040px)/2))}
+nav button{flex:none}
+@media(min-width:700px){nav{padding:8px clamp(16px,3vw,44px);gap:14px}nav select{max-width:420px}
+#prog{display:flex;align-items:center;gap:10px;font-size:14px;margin-left:auto;white-space:nowrap}#prog progress{width:110px;height:8px;accent-color:light-dark(#5f7688,#8ba3b5)}#mask{order:3}}
 @media(max-width:700px){.fix{font-size:14px}nav button{padding:0 9px}}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 @media print{.shell{display:block}.done{display:none}}
 .grp th{background:var(--nav);font-weight:700;text-align:left!important;padding:8px 11px;border:0!important}.heat .grp th{font-size:16px}.cnt.hot{background:light-dark(#f3dcd3,#5a4644)}#toc a:not(.h){padding-left:16px}</style></head><body>
 <header class="band hero">
 <h1>第 8–12 章 分章複習</h1>
-<p>依你的題庫網站統計 106–115 年的 10 次教檢（網站沒有收 107 年），選擇題與非選擇題合計。依章節分類，同一章內考得越多排越前面。格子內是該次考了幾題，點章名或主題名稱可以跳過去。</p>
+<p>統計 106–115 年的 10 次教師資格考試考古題（蒐集來源沒有收 107 年，出處見頁尾），選擇題與非選擇題合計。依章節分類，同一章內考得越多排越前面。格子內是該次考了幾題，點章名或主題名稱可以跳過去。</p>
 <div class="scroll"><table class="heat"><thead><tr id="hh"></tr></thead><tbody id="hb"></tbody></table></div>
-<p class="sub" style="margin-top:10px">「學習單」打勾，表示老師的學習單也有。<b>考得多又打勾的，最值得先讀。</b>章節依課本；課本沒有專節的主題，如歸因、測驗，依題庫網站的章別放。</p>
+<p class="sub" style="margin-top:10px">「學習單」打勾，表示老師的學習單也有。<b>考得多又打勾的，最值得先讀。</b>章節依課本；課本沒有專節的主題，如歸因、測驗，參考考古題蒐集來源標的章別放。</p>
 </header>
 <div class="shell"><nav aria-label="主題目錄"><select id="jump" aria-label="跳到主題"></select><button id="mask" aria-pressed="false">遮住關鍵字</button><div id="prog"><span id="pt"></span><progress id="pb"></progress></div><div id="toc"></div></nav>
 <main>
@@ -101,7 +96,7 @@ article,section{scroll-margin-top:12px}}
 <ul><li>霸凌三要素：<b>故意、持續、造成傷害</b>。處理時<b>不可讓雙方對質</b>。</li><li>旁觀者（非選考過）：不附和、不轉傳、陪伴被欺負的人、告訴大人。</li><li>性霸凌：貶抑<b>性別特徵、特質、性傾向或認同</b>，不要求持續。</li><li>性平三法：<b>性別平等教育法、性別平等工作法、性騷擾防治法</b>。</li></ul>
 <table class="gap"><thead><tr><th>期限</th><th>生對生霸凌</th><th>校園性別事件</th></tr></thead><tbody>
 <tr><td>通報</td><td><b>24 小時</b></td><td><b>24 小時</b></td></tr><tr><td>受理</td><td><b>20 個工作日</b>內書面通知是否受理</td><td>3 日內交性平會，<b>20 日</b>內通知</td></tr><tr><td>處理</td><td>審查小組 → 處理小組（5 個工作日內組成）→ <b>調和或調查</b>，2 個月內完成報告</td><td>性平會調查，受理後 2 個月內完成；調查小組 3 或 5 人</td></tr><tr><td>不服結果</td><td>行為人申訴；被行為人陳情</td><td>30 日內申復，限 1 次</td></tr></tbody></table>
-<div class="note">第 8 章簡報寫的「因應小組、3 日內開會」是舊制。你的網站筆記和老師給的流程圖都採 113 年修正後的新制，上表也是。考前仍建議問老師採哪一版。</div></article>
+<div class="note">第 8 章簡報寫的「因應小組、3 日內開會」是舊制。老師給的流程圖採 113 年修正後的新制，上表也是。考前仍建議問老師採哪一版。</div></article>
 <article id="t-par"><h3>教養風格與管教</h3>
 <div class="quad"><span></span><span class="ax">高涉入（回應多）</span><span class="ax">低涉入（回應少）</span>
 <span class="ax v">高控制</span><div class="q a"><h4>民主威信</h4>有規則也<b>解釋理由</b>、一起討論<small>孩子：自我依賴、自我控制高</small></div><div class="q"><h4>獨斷專權</h4>要求<b>絕對服從</b>，強力處罰<small>孩子：退縮、猜疑</small></div>
@@ -270,8 +265,8 @@ article,section{scroll-margin-top:12px}}
 <table><thead><tr><th>比較</th><th>分辨方法</th></tr></thead><tbody><tr class="grp"><th colspan="2">第 8 章</th></tr><tr><td>工具性／敵意性攻擊</td><td>要<b>東西</b>；要對方<b>受傷</b></td></tr><tr><td>寬容溺愛／疏忽</td><td>控制都低，差在有沒有<b>回應與關愛</b></td></tr><tr><td>性別穩定／性別一致</td><td>換髮型、衣服會<b>困惑</b>是穩定；不會困惑是一致</td></tr><tr><td>聯合遊戲／合作遊戲</td><td>有沒有<b>共同目標與分工</b></td></tr><tr class="grp"><th colspan="2">第 9 章</th></tr><tr><td>組織／精緻化</td><td>把材料<b>分類</b>；把新訊息<b>連到舊知識</b></td></tr><tr><td>倒攝／順攝抑制</td><td>誰被忘記：<b>先學的</b>被忘是倒攝；<b>後學的</b>記不住是順攝</td></tr><tr><td>認知策略／後設認知</td><td><b>做</b>整理；<b>檢查</b>自己懂不懂</td></tr><tr><td>流暢力／變通力</td><td>答案<b>多</b>；答案的<b>類別多</b></td></tr><tr class="grp"><th colspan="2">第 10 章</th></tr><tr><td>被忽視／被拒絕</td><td>沒人<b>注意</b>；有人<b>討厭</b></td></tr><tr class="grp"><th colspan="2">第 11 章</th></tr><tr><td>能力／工作難度</td><td>「<b>我</b>數學不好」是內在；「<b>數學</b>很難」是外在，兩者都穩定</td></tr><tr><td>道德第 3／第 4 階段</td><td>在意<b>某個人</b>的看法；在意<b>制度與規則</b></td></tr><tr><td>道德第 4／第 5 階段</td><td>規則就要守；規則要<b>公平</b>，可以修</td></tr><tr><td>虛擬觀眾／個人寓言</td><td>大家都在<b>看我</b>；我跟大家<b>不同</b>，不會出事</td></tr><tr class="grp"><th colspan="2">第 12 章</th></tr><tr><td>未定型／迷失型</td><td>都沒承諾，差在是否<b>正在探索</b></td></tr></tbody></table></section>
 
 <section class="band alt" id="test"><h2>自我測驗：改寫自考古題</h2>
-<p>先自己答再點開。想做原題，可以回<a href="https://hsuanyu9503.github.io/Children-develop/">你的題庫網站</a>。</p>
-<p class="sub">標「非選題」的是申論題，附擬答供參考。</p><h3>第 8 章</h3><div id="qz8"></div><details><summary><span class="tag">非選題</span> 寫出四種教養風格，並說明控制與涉入程度。（111 年）</summary><div>民主威信：高控制、高涉入。獨斷專權：高控制、低涉入。寬容溺愛：低控制、高涉入。疏忽：低控制、低涉入。各補一句孩子的表現。</div></details><details><summary><span class="tag">非選題</span> 說明工具性、敵意性、關係性攻擊，並各舉一例。（106 年）</summary><div>工具性：以攻擊得到東西，如搶球推人。敵意性：以傷害為目的，如故意打人洩憤。關係性：破壞人際關係，如散布謠言、叫大家別跟他玩。</div></details><details><summary><span class="tag">非選題</span> 學生目睹霸凌時可以怎麼做？提出三項指導做法。（113 年）</summary><div>不附和、不轉傳；在安全的情況下陪伴或帶開被欺負的同學；立刻告訴老師或信任的大人。可用角色扮演練習。</div></details><h3>第 9 章</h3><div id="qz9"></div><details><summary><span class="tag">非選題</span> 從訊息處理理論，對感官、短期、長期記憶分別提出策略。（113 年）</summary><div>感官：用圖片或變化語調引起注意。短期：複誦、組塊。長期：依類別組織、連結生活經驗做精緻化。每項都要配一個教學例子。</div></details><h3>第 10 章</h3><div id="qz10"></div><details><summary><span class="tag">非選題</span> 艾瑞克森：三年級學生課業吃力，老師為何擔憂？提出兩項策略。（115 年）</summary><div>學齡期任務是勤奮對自卑，一直失敗會產生自卑。策略：把任務拆小，讓他累積成功；提供體育、藝術、服務等多元表現機會並具體肯定。</div></details><h3>第 11 章</h3><div id="qz11"></div><details><summary><span class="tag">非選題</span> 用兩個動機理論，幫助筱玲建立數學學習的正向態度。（114 年，學習單也有）</summary><div><b>自我效能</b>：任務由易到難、介紹女性數理楷模、具體肯定解題步驟、允許試錯降低焦慮。<br><b>歸因理論</b>：一起分析錯題，把原因放在可改變的策略與準備，而不是性別或天分；用個人進步取代和男生比較。</div></details><h3>第 12 章</h3><div id="qz12"></div><div class="note">統計方式：由我依題意歸類，每題只算在一個主題；跨章題（如第 2 章的皮亞傑題）也算進來，輔導、諮商、班級經營等其他章節不算。題數反映教檢趨勢，不等於老師的小考範圍。仍要自己讀的兩篇文章：〈培養 10 個好習慣〉和〈兩顆蘋果怎麼分給三個小孩〉。</div></section>
+<p>先自己答再點開。想做原題，可以回考古題來源網站（見頁尾）。</p>
+<p class="sub">標「非選題」的是申論題，附擬答供參考。</p><h3>第 8 章</h3><div id="qz8"></div><details><summary><span class="tag">非選題</span> 寫出四種教養風格，並說明控制與涉入程度。（111 年）</summary><div>民主威信：高控制、高涉入。獨斷專權：高控制、低涉入。寬容溺愛：低控制、高涉入。疏忽：低控制、低涉入。各補一句孩子的表現。</div></details><details><summary><span class="tag">非選題</span> 說明工具性、敵意性、關係性攻擊，並各舉一例。（106 年）</summary><div>工具性：以攻擊得到東西，如搶球推人。敵意性：以傷害為目的，如故意打人洩憤。關係性：破壞人際關係，如散布謠言、叫大家別跟他玩。</div></details><details><summary><span class="tag">非選題</span> 學生目睹霸凌時可以怎麼做？提出三項指導做法。（113 年）</summary><div>不附和、不轉傳；在安全的情況下陪伴或帶開被欺負的同學；立刻告訴老師或信任的大人。可用角色扮演練習。</div></details><h3>第 9 章</h3><div id="qz9"></div><details><summary><span class="tag">非選題</span> 從訊息處理理論，對感官、短期、長期記憶分別提出策略。（113 年）</summary><div>感官：用圖片或變化語調引起注意。短期：複誦、組塊。長期：依類別組織、連結生活經驗做精緻化。每項都要配一個教學例子。</div></details><h3>第 10 章</h3><div id="qz10"></div><details><summary><span class="tag">非選題</span> 艾瑞克森：三年級學生課業吃力，老師為何擔憂？提出兩項策略。（115 年）</summary><div>學齡期任務是勤奮對自卑，一直失敗會產生自卑。策略：把任務拆小，讓他累積成功；提供體育、藝術、服務等多元表現機會並具體肯定。</div></details><h3>第 11 章</h3><div id="qz11"></div><details><summary><span class="tag">非選題</span> 用兩個動機理論，幫助筱玲建立數學學習的正向態度。（114 年，學習單也有）</summary><div><b>自我效能</b>：任務由易到難、介紹女性數理楷模、具體肯定解題步驟、允許試錯降低焦慮。<br><b>歸因理論</b>：一起分析錯題，把原因放在可改變的策略與準備，而不是性別或天分；用個人進步取代和男生比較。</div></details><h3>第 12 章</h3><div id="qz12"></div><div class="note"><strong>考古題出處</strong>：教師資格考試歷年試題，透過<a href="https://hsuanyu9503.github.io/Children-develop/">兒童發展複習站</a>（他人製作的網站，本頁只用它蒐集考古題）。版面與重點整理為另外製作。<br>統計方式：依題意人工歸類，每題只算在一個主題；跨章題（如第 2 章的皮亞傑題）也算進來，輔導、諮商、班級經營等其他章節不算。題數反映教檢趨勢，不等於老師的小考範圍。仍要自己讀的兩篇文章：〈培養 10 個好習慣〉和〈兩顆蘋果怎麼分給三個小孩〉。</div></section>
 </main></div>
 <script>{
 const Y=['106','108①','108②','109','110','111','112','113','114','115'],K=['106','1081','1082','109','110','111','112','113','114','115'];
