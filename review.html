@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>兒童發展 8–12 章複習</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fdfcfa,#20262c);--ink:light-dark(#3d4650,#e3e6e8);--mut:light-dark(#68737d,#a9b3bb);--line:light-dark(#dde1e2,#434d56);--blue:light-dark(#a3b9c9,#7892a5);--hero:light-dark(#dfe9ef,#2b3640);--nav:light-dark(#f6eee0,#383530);--soft:light-dark(#f0f4f6,#2a323a);--key:light-dark(#9c5548,#e6b3a6);--yel:#f1dfb4;--pink:light-dark(#f7e8e4,#443536);--sun:light-dark(#f9f1dc,#413c2f)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans TC","Microsoft JhengHei",sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,52px) max(16px,calc((100vw - 1160px)/2))}
+.hero{background:var(--hero)}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.1;margin:0 0 10px}
+h2{font-size:clamp(26px,3.6vw,36px);line-height:1.2;margin:0 0 6px}
+h3{font-size:20px;margin:34px 0 10px}
+h4{font-size:17px;margin:0 0 4px}
+p{margin:0 0 10px;max-width:70ch}ul,ol{margin:0;padding-left:1.3em}li{margin:3px 0}
+b{color:var(--key)}
+.sub{color:var(--mut)}
+nav{position:sticky;top:0;z-index:5;background:var(--nav);border-bottom:1px solid var(--line);display:flex;gap:4px;align-items:center;overflow-x:auto;padding:6px max(16px,calc((100vw - 1160px)/2))}
+nav a,nav button{flex:none;color:var(--ink);font:700 15px/1 inherit;font-family:inherit;font-size:15px;text-decoration:none;padding:0 12px;min-height:44px;display:flex;align-items:center;border:0;background:none;cursor:pointer;border-radius:6px}
+nav button{background:light-dark(#5f7688,#8ba3b5);color:light-dark(#fff,#1f262d);margin-left:auto}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--key);outline-offset:2px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;vertical-align:top;padding:9px 11px;border-bottom:1px solid var(--line)}
+td:first-child:not([rowspan]){min-width:4.2em}thead th{border-bottom:2px solid currentColor}
+.hero th,.hero td{border-color:var(--line)}.hero table{min-width:640px}
+.hero .now{background:light-dark(#ffffff99,#ffffff12)}
+.steps{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:6px}
+.steps>div{--i:1;margin-top:calc((var(--n) - var(--i))*14px);background:var(--soft);padding:12px;border-top:5px solid var(--blue)}
+.steps>div:nth-child(2){--i:2}.steps>div:nth-child(3){--i:3}.steps>div:nth-child(4){--i:4}.steps>div:nth-child(5){--i:5}.steps>div:nth-child(6){--i:6}
+.steps small,.q small{display:block;color:var(--mut);font-size:14px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:26px}
+.two h3{margin-top:26px}
+.quad{display:grid;grid-template-columns:34px minmax(0,1fr) minmax(0,1fr);gap:6px;max-width:860px}
+.quad .ax{font-weight:700;text-align:center;font-size:14px;align-self:center}
+.quad .v{writing-mode:vertical-rl;justify-self:center}
+.q{background:var(--soft);padding:12px}.q.a{background:var(--sun)}.q.r{background:var(--pink)}
+.note{background:var(--sun);padding:12px 14px;margin:14px 0}
+.tag{font-size:13px;border:1px solid currentColor;border-radius:4px;padding:0 5px;color:var(--mut);white-space:nowrap}
+.alt{background:var(--soft)}.alt .steps>div,.alt .q:not(.a,.r),.alt details{background:var(--bg)}
+svg{display:block;width:100%;height:auto;max-width:720px}svg text{fill:var(--ink);font-size:15px}
+details{background:var(--soft);padding:0 14px;margin:8px 0}summary{cursor:pointer;padding:12px 0;font-weight:700}details>div{padding-bottom:14px}
+.hide main b:not(.on),.hide .hero b:not(.on){color:transparent;background:var(--mut);border-radius:3px;cursor:pointer}
+
+@media(max-width:700px){.steps{grid-template-columns:1fr}.steps>div{margin-top:0;padding:10px 12px;border-top:0;border-left:5px solid var(--blue)}table{font-size:14px}th,td{padding:8px 6px}.q{padding:9px;font-size:14px}}
+@media print{nav{display:none}.band{padding:12px 0}.hero{background:none}h3,h4{break-after:avoid}tr,.q,.steps>div,svg{break-inside:avoid}}
+.gap{margin-top:14px}h4.gap{margin-top:20px}article{padding-bottom:18px}article+article{border-top:1px solid var(--line)}article{scroll-margin-top:60px}
+a{color:inherit}.cnt{display:inline-block;font-size:14px;font-weight:400;background:var(--nav);padding:1px 9px;border-radius:12px;margin-left:4px}
+.steps.flat>div{margin-top:0}.hero .heat{min-width:0}.heat th,.heat td{padding:5px 4px;text-align:center;vertical-align:middle;font-size:15px;border-color:light-dark(#fdfcfa,#20262c)}.heat th:first-child{text-align:left;font-weight:500;white-space:nowrap}.heat .n{font-weight:700;font-size:18px}
+.heat .h0{background:light-dark(#ffffff70,#ffffff08)}.heat .h1{background:light-dark(#f3dcd3,#5a4644)}.heat .h2{background:light-dark(#e5b9ab,#7d5a53)}.heat .h3{background:light-dark(#d0917f,#a87365);font-weight:700}
+.heat th+th,.heat td{border-left:2px solid light-dark(#dfe9ef,#2b3640)}
+@media(max-width:700px){.heat{min-width:560px!important}}
+/* 換行：文字填滿欄寬，隨版面重排；關鍵詞不從中間斷開 */
+p{max-width:none}p,li,td,summary,.note{text-wrap:pretty;overflow-wrap:break-word;line-break:strict}h1,h2,h3{text-wrap:balance}
+b,h4,th{word-break:keep-all;overflow-wrap:break-word}
+.quad,svg{max-width:none}svg{max-width:820px;margin-inline:auto}
+.fix{display:block;font-size:15px;line-height:1.55;color:var(--mut);margin-top:2px}
+.fix{color:var(--ink);background:var(--sun);padding:5px 9px;margin-top:6px}
+.band{padding:clamp(26px,3.4vw,46px) clamp(16px,3vw,44px)}
+.hero{padding-inline:max(16px,calc((100vw - 1320px)/2))}
+.shell{max-width:1360px;margin:auto}
+nav{padding:6px 12px;gap:6px;overflow:visible}
+nav button{margin:0;padding:0 11px;font-size:14px}nav button[aria-pressed=true]{background:var(--key);color:var(--bg)}
+nav select{flex:1;min-width:0;min-height:44px;font:inherit;font-size:15px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:0 8px}
+#toc,#prog{display:none}
+article,section{scroll-margin-top:66px}html{scroll-padding-top:0}
+.done{font:inherit;font-size:14px;color:var(--ink);background:none;border:1px solid var(--blue);border-radius:6px;min-height:40px;padding:0 14px;margin-top:18px;cursor:pointer}
+.done[aria-pressed=true]{background:var(--sun)}
+summary:hover,.heat a:hover,#toc a:hover{color:var(--key)}
+td:first-child{word-break:keep-all}
+@media(min-width:1000px){
+.shell{display:grid;grid-template-columns:236px minmax(0,1fr)}
+nav{position:sticky;top:0;height:100vh;overflow-y:auto;flex-direction:column;align-items:stretch;border:0;padding:18px 12px;gap:8px}
+nav select{display:none}#toc,#prog{display:block}#prog{font-size:14px;margin:2px 4px}
+#prog progress{display:block;width:100%;height:8px;margin-top:4px;accent-color:light-dark(#5f7688,#8ba3b5)}
+nav button{justify-content:center;flex:none}
+#toc a{min-height:32px;padding:4px 8px;font-size:14px;font-weight:400;line-height:1.35}#toc a.h{font-weight:700;margin-top:8px}
+#toc a.now{background:var(--bg);font-weight:700;box-shadow:inset 3px 0 var(--key)}#toc a.ok::after{content:"✓";margin-left:auto;color:var(--key)}
+article,section{scroll-margin-top:12px}}
+@media(max-width:700px){.fix{font-size:14px}nav button{padding:0 9px}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+@media print{.shell{display:block}.done{display:none}}
+.grp th{background:var(--nav);font-weight:700;text-align:left!important;padding:8px 11px;border:0!important}.heat .grp th{font-size:16px}.cnt.hot{background:light-dark(#f3dcd3,#5a4644)}#toc a:not(.h){padding-left:16px}</style></head><body>
+<header class="band hero">
+<h1>第 8–12 章 分章複習</h1>
+<p>依你的題庫網站統計 106–115 年的 10 次教檢（網站沒有收 107 年），選擇題與非選擇題合計。依章節分類，同一章內考得越多排越前面。格子內是該次考了幾題，點章名或主題名稱可以跳過去。</p>
+<div class="scroll"><table class="heat"><thead><tr id="hh"></tr></thead><tbody id="hb"></tbody></table></div>
+<p class="sub" style="margin-top:10px">「學習單」打勾，表示老師的學習單也有。<b>考得多又打勾的，最值得先讀。</b>章節依課本；課本沒有專節的主題，如歸因、測驗，依題庫網站的章別放。</p>
+</header>
+<div class="shell"><nav aria-label="主題目錄"><select id="jump" aria-label="跳到主題"></select><button id="mask" aria-pressed="false">遮住關鍵字</button><div id="prog"><span id="pt"></span><progress id="pb"></progress></div><div id="toc"></div></nav>
+<main>
+<section class="band" id="c8"><h2>第 8 章 兒童期早期的心理社會發展</h2><p class="sub">約 3–6 歲。攻擊與霸凌、教養最常考；遊戲、三角關係、社會鍵和社群媒體考古題少，但學習單有。</p>
+<article id="t-agg"><h3>攻擊行為與霸凌</h3>
+<table><thead><tr><th>依據</th><th>類型一</th><th>類型二</th></tr></thead><tbody>
+<tr><td>目的</td><td><b>工具性</b>：為了得到東西，如搶玩具而推人</td><td><b>敵意性</b>：就是要傷害對方</td></tr>
+<tr><td>形式</td><td><b>外顯</b>：肢體暴力、口頭威脅</td><td><b>關係</b>：造謠、排擠</td></tr>
+<tr><td>起因</td><td><b>反應性</b>：衝動、報復</td><td><b>主動性</b>：為控制、權力、地位</td></tr></tbody></table>
+<ul class="gap"><li>成因（非選考過）：氣質、不安全依附或虐待、文化與示範、媒體暴力。</li><li><b>減敏感作用</b>：暴力看多了，對別人受害不再不安。</li><li><b>社會學習論</b>：模仿楷模；看到別人發言被嘲笑，自己也不敢說，是<b>替代性懲罰</b>。</li><li>講義：互動電玩的影響<b>大於電視</b>，因為孩子扮演攻擊者還得到酬賞。<small class="fix">注意：學界對影響多大仍有爭議。美國心理學會 2020 年認為和攻擊行為有小幅關聯，但不足以說會導致暴力犯罪。小考照講義答。</small></li><li>男生較常外顯、女生較常關係攻擊：生理差異加上<b>社會期許</b>。</li><li>無差別攻擊是長期累積的<b>生命風險歷程</b>，不能簡化成單一疾病或人格。</li><li><b>利社會行為</b>：意圖嘉惠別人的自願行為。</li><li>前額葉抑制衝動；杏仁核察覺他人的害怕。</li></ul>
+<h4 class="gap">霸凌與性別事件</h4>
+<ul><li>霸凌三要素：<b>故意、持續、造成傷害</b>。處理時<b>不可讓雙方對質</b>。</li><li>旁觀者（非選考過）：不附和、不轉傳、陪伴被欺負的人、告訴大人。</li><li>性霸凌：貶抑<b>性別特徵、特質、性傾向或認同</b>，不要求持續。</li><li>性平三法：<b>性別平等教育法、性別平等工作法、性騷擾防治法</b>。</li></ul>
+<table class="gap"><thead><tr><th>期限</th><th>生對生霸凌</th><th>校園性別事件</th></tr></thead><tbody>
+<tr><td>通報</td><td><b>24 小時</b></td><td><b>24 小時</b></td></tr><tr><td>受理</td><td><b>20 個工作日</b>內書面通知是否受理</td><td>3 日內交性平會，<b>20 日</b>內通知</td></tr><tr><td>處理</td><td>審查小組 → 處理小組（5 個工作日內組成）→ <b>調和或調查</b>，2 個月內完成報告</td><td>性平會調查，受理後 2 個月內完成；調查小組 3 或 5 人</td></tr><tr><td>不服結果</td><td>行為人申訴；被行為人陳情</td><td>30 日內申復，限 1 次</td></tr></tbody></table>
+<div class="note">第 8 章簡報寫的「因應小組、3 日內開會」是舊制。你的網站筆記和老師給的流程圖都採 113 年修正後的新制，上表也是。考前仍建議問老師採哪一版。</div></article>
+<article id="t-par"><h3>教養風格與管教</h3>
+<div class="quad"><span></span><span class="ax">高涉入（回應多）</span><span class="ax">低涉入（回應少）</span>
+<span class="ax v">高控制</span><div class="q a"><h4>民主威信</h4>有規則也<b>解釋理由</b>、一起討論<small>孩子：自我依賴、自我控制高</small></div><div class="q"><h4>獨斷專權</h4>要求<b>絕對服從</b>，強力處罰<small>孩子：退縮、猜疑</small></div>
+<span class="ax v">低控制</span><div class="q"><h4>寬容溺愛</h4>親切、<b>少要求</b><small>孩子：自制力與挫折容忍力低</small></div><div class="q r"><h4>疏忽型</h4>只顧<b>自己的需求</b><small>孩子：我行我素，難適應校規</small></div></div>
+<div class="two"><div><h4 class="gap">家庭</h4><ul><li><b>親職化兒童</b>：角色反轉，代替父母照顧家人，早熟而壓抑需求</li></ul></div>
+<div><h4 class="gap">管教</h4><ul><li><b>正向管教</b>：了解原因、討論後果、肯定好行為；<b>強迫道歉不算</b></li><li><b>邏輯後果</b>：後果與行為有關，如打翻水就拖乾並道歉</li><li><b>直升機父母</b>：過度關心與控制</li><li><b>小飛俠症候群</b>：成年仍如孩童，逃避責任</li></ul></div></div></article>
+<article id="t-self"><h3>自我概念</h3><ul>
+<li>艾瑞克森學齡前：<b>積極主動／罪惡感</b>，發展良好就有追求目標的勇氣</li>
+<li><b>自我概念</b>：對自己優缺點、能力、態度與價值的整體知覺</li>
+<li><b>類別自我</b>：「我是女生，我六歲」</li>
+<li>入學後自尊由<b>高估降到符合現實</b>，不等於自卑</li>
+<li>美國長大的孩子較多<b>個人主義</b>特質；臺灣長大的較多<b>關係</b>特質</li></ul>
+<div class="steps gap" style="--n:3"><div><h4>單一表徵</h4><small>約 4 歲</small>單向度，兩種情緒無法並存</div><div><h4>表徵構圖</h4><small>約 5 歲</small>有邏輯，但<b>全有或全無</b></div><div><h4>表徵系統</h4><small>小學</small><b>多向度</b>、均衡切實際；會比較真實與理想自我</div></div><p class="gap">5–7 歲的自我界定用<b>外在、具體、可觀察</b>的特質，例如「我跑很快」。還說不出普遍特質、自我批評或矛盾描述，因為無法<b>去集中化</b>。</p></article>
+<article id="t-sex"><h3>性別發展</h3>
+<div class="steps" style="--n:3"><div><h4>性別認同</h4><small>2–3 歲</small>能說出自己和他人的性別</div><div><h4>性別穩定</h4><small>4–5 歲</small>知道性別不會改變，但靠<b>外表和刻板印象</b>判斷</div><div><h4>性別一致</h4><small>約 6–8 歲</small>外表改變<b>不影響性別本質</b></div></div>
+<ul class="gap"><li>性別恆定像性別的<b>保留概念</b>，也是<b>自我社會化的起始點</b>（101 教檢）。柯爾柏格主張<b>性別認知先於性別行為</b>。</li><li>譯名陷阱：有的書譯成「基本性別認定、性別穩定、性別恆定」。看英文最準：identity、stability、consistency。</li><li>學生被笑娘娘腔：幫助他<b>接納自己</b>，不是要他改變。</li><li>減少性別歧視（109 非選）：檢視教材、平均分配角色與機會、介紹不同性別楷模、制止性別羞辱、討論刻板印象。</li><li><b>刻板印象威脅</b>：擔心印證「女生數學差」而表現失常。</li></ul>
+<div class="two"><div><h4 class="gap">性別發展理論</h4><ul><li>生物學：基因與遺傳</li><li>演化論：性別天擇</li><li>心理分析：對父母的<b>認同</b></li><li>認知理論：<b>自我歸類</b></li><li>性別基模：依<b>文化指示</b></li><li>社會學習：<b>模仿、增強</b></li></ul></div>
+<div><h4 class="gap">名詞</h4><ul><li>性別角色：被認為適合男或女的行為</li><li>性別塑造：性別角色的<b>習得</b></li><li>性別刻板印象：<b>先入為主</b>的論斷</li><li>多元性別：像<b>光譜</b>，非二元</li><li>性別認同：對自己性別及其意涵的覺知</li><li>個別差異<b>大於</b>性別差異</li><li>DSM-5 已移除「性別認同障礙」，另設「性別不安」</li></ul></div></div></article>
+<article id="t-play"><h3>帕頓的六種遊戲</h3>
+<div class="steps" style="--n:6"><div><h4>非專注</h4>沒投入，東看西看</div><div><h4>旁觀者</h4>看別人玩</div><div><h4>單獨</h4>自己玩</div><div><h4>平行</h4>在一起但<b>互不影響</b></div><div><h4>聯合</h4>有交流，<b>玩伴勝於遊戲</b></div><div><h4>合作</h4><b>組織、分工</b></div></div>
+<p class="gap">認知遊戲（史密蘭斯基）：功能 → 建構 → 戲劇 → 規則遊戲。</p></article>
+<article id="t-tri"><h3>三角關係與社會鍵 <span class="tag">學習單</span></h3>
+<div class="two"><div><h4>Bowen 三角關係</h4><p>兩人有壓力時，把第三者拉進來減緩焦慮。</p><ul><li><b>跨世代聯盟</b>：與孩子結盟</li><li><b>代罪羔羊</b>：孩子變成問題兒童</li><li><b>親職化兒童</b>：孩子當小爸媽</li></ul></div>
+<div><h4>Hirschi 四種社會鍵</h4><ul><li><b>依附</b>：情感連結 → 經營師生關係</li><li><b>奉獻</b>：已投入的努力 → 訂目標、累積成就</li><li><b>參與</b>：正當活動 → 社團、幹部</li><li><b>信仰</b>：內化規範 → 共訂班規</li></ul><p><b>破窗理論</b>：環境沒人管，會引來更多破壞；所以小問題及時處理。</p></div></div></article>
+<article id="t-media"><h3>社群媒體與幸福感 <span class="tag">學習單</span></h3><ul><li>幸福感下滑集中在北美、紐澳、西歐</li><li>滿意度較高：<b>通訊、看新聞、學習、創作</b></li><li>較低：<b>瀏覽社群、玩遊戲、隨意滑</b></li><li><b>學校歸屬感</b>的影響約為使用時間的 6 倍（全球；英國和愛爾蘭約 4 倍）</li><li>離不開是因為<b>集體行動陷阱</b>；弱勢學生受害更大</li><li>澳洲 2025 年 12 月起，最低年齡由 13 歲提高到 <b>16 歲</b></li></ul></article></section>
+<section class="band alt" id="c9"><h2>第 9 章 兒童期中期的身體與認知</h2><p class="sub">約 6–12 歲。考古題最多的一章，先讀記憶、具體運思期、後設認知和智力。</p>
+<article id="t-mem"><h3>訊息處理與記憶</h3>
+<div class="steps flat" style="--n:3">
+<div><h4>感官記憶</h4>極短暫保留感官輸入<small>策略：引起<b>注意</b></small></div>
+<div><h4>短期／工作記憶</h4>容量<b>有限</b>，一邊暫存一邊處理<small>策略：<b>複誦、組塊</b></small></div>
+<div><h4>長期記憶</h4>較持久保存知識、經驗與技能<small>策略：<b>組織、精緻化</b></small></div></div>
+<p class="gap">113 年非選就考這張圖：三個階段各提出記憶策略。</p>
+<div class="two"><div><h4>工作記憶的四個成分</h4><ul><li><b>中央執行系統</b>：分配注意、協調整合</li><li>語音迴路：暫存聲音</li><li>視空間畫板：暫存圖像、位置</li><li>情節緩衝器：整合不同來源的訊息</li></ul></div>
+<div><h4>長期記憶的類型</h4><ul><li><b>情節記憶</b>：親身經歷，如去年校外教學</li><li>語意記憶：事實與概念</li><li>程序記憶：技能，如騎車</li><li>內隱記憶：很早具備，學齡期<b>變化不大</b></li></ul></div></div>
+<h4 class="gap">記憶策略</h4>
+<table><tbody>
+<tr><td>複誦</td><td><b>反覆唸</b>來維持訊息</td></tr>
+<tr><td>組織</td><td>依關係<b>分類</b>：沙發、香蕉、黃狗分成家具、水果、動物</td></tr>
+<tr><td>組塊（集組）</td><td>合併成<b>較少的單位</b>，降低工作記憶負荷</td></tr>
+<tr><td>精緻化</td><td>把新訊息<b>連到舊知識</b></td></tr>
+<tr><td>關鍵字法</td><td>用<b>諧音</b>連到詞義：bounce「棒死了」</td></tr>
+<tr><td>外在記憶輔助</td><td>靠<b>外物</b>提醒：便條、鬧鐘</td></tr></tbody></table>
+<div class="two"><div><h4 class="gap">干擾與改變</h4><ul><li><b>倒攝抑制</b>：後學的干擾先學的。學了最小公倍數，反而忘了最大公因數</li><li><b>順攝抑制</b>：先學的干擾後學的</li><li><b>類化</b>：把學過的策略用到相似的新題</li><li>剛學會的策略，<b>不會</b>立刻用到各種情境</li></ul></div>
+<div><h4 class="gap">教學應用</h4><ul><li>放慢、分段講解：降低<b>工作記憶負荷</b></li><li>教材有組織：降低<b>外在認知負荷</b></li><li><b>前導組織</b>：教新課<b>之前</b>先連結舊經驗，如先玩翹翹板再教槓桿</li><li><b>執行功能</b>：抑制控制、工作記憶、認知彈性。一直忍不住唸出「我」，是抑制較弱</li></ul></div></div></article>
+<article id="t-piaget"><h3>皮亞傑：具體運思期</h3>
+
+<p>約 7–11 歲，能對<b>具體事物</b>做邏輯思考。下表是課本表 9-2 的能力，加上考題常考的去集中化與可逆性。</p>
+<table><tbody>
+<tr><td>去集中化</td><td>同時注意<b>一個以上的面向</b>，不被外表誤導</td></tr>
+<tr><td>可逆性</td><td>8＋6＝14，<b>反推</b> 14－6＝8</td></tr>
+<tr><td>保留概念</td><td>順序：<b>數量 → 長度 → 重量 → 體積</b>；不同時出現，稱平行差距</td></tr>
+<tr><td>遞移推理</td><td><b>A＞B、B＞C，所以 A＞C</b></td></tr>
+<tr><td>系列化</td><td>依長短等向度<b>排序</b></td></tr>
+<tr><td>分類</td><td>依特性分類，懂得<b>階層包含</b></td></tr>
+<tr><td>歸納／演繹</td><td><b>個別到整體</b>，此期已具備；<b>整體到個別</b>，形式運思期才發展</td></tr><tr><td>空間思維</td><td>會用地圖，能清楚指路</td></tr>
+<tr><td>因果律</td><td>考慮物理特性的影響（天秤問題）</td></tr>
+<tr><td>數字與數學</td><td>能心算，解簡單應用題 <span class="tag">補充</span></td></tr></tbody></table>
+
+<p class="gap">教學應用：國小學生多在具體運思期，所以先用<b>實物操作</b>（數棒條、圓形切片），再走向抽象。</p></article>
+<article id="t-meta"><h3>後設認知與自我調整學習</h3>
+<p><b>後設認知</b>是對自己認知活動的了解、<b>監控與調節</b>。發現自己讀不懂而想辦法弄懂、分析考卷錯誤原因、知道要抄下電話才記得住，都是。</p>
+<div class="steps flat" style="--n:3"><div><h4>前思考（前備）</h4>設定目標、規劃策略</div><div><h4>表現</h4>執行策略、<b>自我監控</b></div><div><h4>自我反思</h4>自我評價、<b>成敗歸因</b>、調整</div></div>
+<p class="gap">上圖是 Zimmerman 的自我調整學習循環，115 年考「反思階段會做什麼」。</p>
+<table><thead><tr><th>知識類型</th><th>意思</th><th>例子</th></tr></thead><tbody>
+<tr><td>陳述性</td><td><b>知道什麼</b></td><td>面積公式是什麼</td></tr>
+<tr><td>程序性</td><td><b>如何做</b></td><td>做乘除法運算</td></tr>
+<tr><td>條件性（自我調整）</td><td><b>何時、為何用</b></td><td>知道比較兩個理論時適合畫表格</td></tr></tbody></table>
+<p class="gap">陷阱：整理歸納重點屬於<b>認知策略</b>；檢查自己懂不懂才是<b>後設認知策略</b>。</p></article>
+<article id="t-iq"><h3>智力與創造力</h3>
+<table><thead><tr><th>史坦柏格三元論</th><th>判斷線索</th></tr></thead><tbody>
+<tr><td><b>分析</b>（組合）</td><td>比較、評估、推理；<b>學業成績</b></td></tr>
+<tr><td><b>創造</b>（經驗）</td><td>從經驗領悟，提出新想法</td></tr>
+<tr><td><b>實用</b>（情境）</td><td><b>適應或改變環境</b>：轉學很快融入、用多國語言賣紀念品</td></tr></tbody></table>
+<div class="two"><div><h4 class="gap">基爾福特與創造力</h4><ul><li><b>擴散性思考</b>：越多越好，如雨傘的所有用途；與創造力最相關</li><li><b>聚斂性思考</b>：找唯一正解</li><li>流暢力＝<b>數量多</b>；變通力＝<b>類別多</b>；獨創力＝<b>少見</b>；精進力＝<b>細節</b></li><li>培養創造力：自由交換意見、嘗試不同方法</li></ul></div>
+<div><h4 class="gap">迦納的八種智能</h4><p>語文、邏輯數學、<b>空間</b>（組裝積木模型）、肢體動覺、音樂、人際、內省、自然觀察。</p><p><b>情緒智力</b>：善解人意，又能合宜表達感受。</p></div></div>
+<div class="note">講義寫智力結構 5×6×5＝150，但它列出的產物有 6 類，照列應是 5×6×6＝180。150 是較早的版本（5×5×6）。若老師考數字，先以講義的 150 作答，並可請老師確認。</div></article>
+<article id="t-read"><h3>閱讀、語言與學習障礙</h3><ul>
+<li><b>學習障礙</b>：<b>智力正常</b>，但聽、說、讀、寫、算有顯著困難。把 pet 看成 bet 是典型例子；總智商<b>不會</b>低於 70</li>
+<li><b>閱讀理解監控</b>：讀到一半停下來問自己、用自己的話解釋</li>
+<li>老師先問人事物，再問動機，最後評價觀點：<b>鷹架支持</b></li>
+<li>評量口語敘事，<b>不能用背誦詩詞</b></li>
+<li>雙語經驗有利於<b>執行功能</b>（111 年官方答案）<small class="fix">注意：近年的統合分析發現，這個優勢很小或幾乎沒有。考試照官方答案。</small></li>
+<li><b>脈絡效果</b>：由前後文推論詞義</li>
+<li><b>語用</b>：語言的實際用途；低年級還<b>不懂諷刺語</b></li>
+<li>語音教學法是<b>部分到整體</b>；全語言教學法是<b>整體到部分</b></li>
+<li>第二語言教育：英語浸入、雙語教育、雙向學習</li></ul></article>
+<article id="t-test"><h3>測驗與統計</h3>
+<p>教檢考 5 題，但教師甄試考得很多，準備教甄時要加強。</p>
+<div class="two"><div><h4>信度：分數穩不穩定</h4><ul><li><b>再測信度</b>：同一份測驗，隔段時間再測</li><li>複本信度：兩份等值測驗</li><li>內部一致性：折半、α 係數</li></ul></div>
+<div><h4>效度：有沒有測到目標</h4><ul><li><b>內容效度</b>：題目能代表內容範圍</li><li><b>效標關聯效度</b>：與學業成績等外部表現的相關</li><li><b>建構效度</b>：是否符合依據的<b>理論</b></li></ul></div></div>
+<svg viewBox="0 0 640 235" role="img" aria-label="常態分配：智商、T分數與百分等級對照"><path d="M20 160C110 158 150 145 200 100C245 58 270 20 320 20C370 20 395 58 440 100C490 145 530 158 620 160Z" fill="var(--soft)" stroke="var(--blue)" stroke-width="3"/><path d="M20 160H620M120 160V150M220 160V80M320 160V20M420 160V80M520 160V150" stroke="var(--blue)" stroke-width="2"/><g text-anchor="middle"><text x="120" y="182">70</text><text x="220" y="182">85</text><text x="320" y="182">100</text><text x="420" y="182">115</text><text x="520" y="182">130</text><text x="120" y="204">30</text><text x="220" y="204">40</text><text x="320" y="204">50</text><text x="420" y="204">60</text><text x="520" y="204">70</text><text x="120" y="226">2</text><text x="220" y="226">16</text><text x="320" y="226">50</text><text x="420" y="226">84</text><text x="520" y="226">98</text></g><g><text x="20" y="182">智商</text><text x="20" y="204">T 分數</text><text x="20" y="226">百分等級</text></g></svg>
+<ul class="gap"><li><b>T 分數＝50＋10z</b>。T 分數 40 是低一個標準差，百分等級約 <b>16</b>。</li><li>百分等級 90：<b>勝過 90％ 的人</b>，不是答對 90％。</li><li>智商低於 70、高於 130 各約 2.5％（講義的概數，精確值約 2.3％）；70–85 是邊緣智能。</li><li>魏氏幼兒版 3 歲–7 歲 3 個月；成人第三版 16–84 歲。這是講義的舊版本，現在已有更新的版本。</li></ul></article>
+<article id="t-pmoral"><h3>皮亞傑的道德推理</h3>
+<table><thead><tr><th></th><th>他律：道德現實論<br>約 5–8 歲</th><th>合作性：道德相對論<br>8 歲後，漸入自律</th></tr></thead><tbody>
+<tr><td>看什麼</td><td><b>結果</b></td><td><b>意圖</b></td></tr><tr><td>規則</td><td><b>不可改變</b></td><td>人訂的，可以改</td></tr><tr><td>權威</td><td>服從</td><td>相互尊敬</td></tr><tr><td>處罰</td><td>嚴厲</td><td>溫和，補償改過</td></tr><tr><td>超自然力量</td><td>與道德規律結合</td><td>與道德規律不同</td></tr></tbody></table>
+<p class="gap">講義把 0–2 歲列為<b>無律</b>（有些書寫到 5 歲以前）。最後達到<b>自律</b>：依自己的價值結構獨立判斷。</p></article>
+<article id="t-body"><h3>身體發展與肥胖</h3><p>109 年非選考過肥胖的原因與協助。</p><ul><li>肥胖原因：遺傳、飲食、活動不足、睡眠不足與環境</li><li>協助：<b>運動多、健康吃、睡眠足</b>，避免標籤與羞辱</li><li><b>身體心像</b>：對自己外貌的信念，負面時易飲食失調</li><li>灰質因刪減樹突而減少；白質持續<b>髓鞘化</b></li><li>意外傷害 <b>6 歲</b>最多：錯估自己能力</li><li><b>纏鬥式遊戲</b>不是打架，用來評估力量</li><li>運動由自由遊戲轉為<b>有組織的體育競技</b></li></ul></article></section>
+<section class="band" id="c10"><h2>第 10 章 兒童期中期的心理社會發展</h2><p class="sub">約 6–12 歲。情緒困擾與同儕關係是重點。</p>
+<article id="t-emo"><h3>情緒困擾、壓力與因應</h3>
+<table><thead><tr><th>困擾</th><th>判斷線索</th></tr></thead><tbody>
+<tr><td>學校恐懼症</td><td>一想到<b>上學</b>就害怕、抗拒。108① 考題的線索是「在學校害怕、不說話，在家正常」，官方答案是這個<small class="fix">注意：如果主要問題是「在特定場合說不出話」，臨床上更像選擇性緘默。</small></td></tr>
+<tr><td>分離焦慮</td><td>怕<b>與照顧者分開</b></td></tr>
+<tr><td>社會恐懼症</td><td>怕<b>被別人評價</b></td></tr>
+<tr><td>兒童期憂鬱症</td><td>持續低落或易怒，失去興趣</td></tr>
+<tr><td>行為規範障礙</td><td>打架、偷竊、破壞，<b>反覆侵犯他人權利</b></td></tr></tbody></table>
+<div class="two"><div><h4 class="gap">兩種分類</h4><ul><li><b>外向性</b>問題：攻擊、罵人、違規</li><li><b>內向性</b>問題：退縮、焦慮、憂鬱</li><li><b>問題中心</b>因應：處理問題本身，如請教學習方法</li><li><b>情緒中心</b>因應：調整情緒，如放鬆、找人談</li></ul></div>
+<div><h4 class="gap">老師怎麼做</h4><ul><li>學生透露想消失：<b>立即對話並評估自殺風險</b>，再轉介</li><li>考試焦慮：放鬆訓練、系統減敏感、改變災難化想法</li><li>分離焦慮：同理、固定的道別流程、逐步適應</li><li>同學過世：說明事實、允許哀傷、紀念活動、找出高風險學生</li></ul></div></div>
+<p class="gap">復原力的三個保護因子：<b>個性、家庭的支持、家庭外的環境網絡</b>。講義另列「分裂行為疾患」。壓力來自社會變遷、競爭、媒體比較與人際孤立，不只是個人因素。</p></article>
+<article id="t-peer"><h3>同儕關係與觀點取替</h3>
+<h4>社會計量法</h4><p>用<b>同儕提名法</b>或<b>同儕評量法</b>了解學生在班上的地位。</p>
+<div class="quad"><span></span><span class="ax">少人喜歡</span><span class="ax">多人喜歡</span>
+<span class="ax v">多人討厭</span><div class="q r"><h4>被拒絕組</h4>負向提名多</div><div class="q"><h4>受爭議組</h4>正負提名<b>都多</b></div>
+<span class="ax v">少人討厭</span><div class="q"><h4>被忽視組</h4>正負提名<b>都少</b>，常獨來獨往</div><div class="q a"><h4>受歡迎組</h4>正向提名多，友善助人</div></div>
+<p class="gap">中央是平均（普通）組。</p>
+<h4 class="gap">西爾曼（薛爾曼）的兩套階段，題目問的不同</h4>
+<div class="scroll"><table><thead><tr><th>階段</th><th>觀點取替（考過 2 題）</th><th>友誼階段（學習單）</th></tr></thead><tbody>
+<tr><td>0</td><td>自我中心：分不清彼此想法</td><td>短暫玩伴：一起玩就是朋友</td></tr>
+<tr><td>1</td><td><b>社會訊息</b>：老師知道原因就不會生氣</td><td><b>單向妥協</b>：朋友要順我的意</td></tr>
+<tr><td>2</td><td><b>自我反思</b>：從對方立場看自己</td><td><b>雙向同享</b>，但不共患難</td></tr>
+<tr><td>3</td><td><b>第三人</b>：同時看雙方；110 年考題說的是小學高年級</td><td><b>親密分享</b>：重視忠誠</td></tr>
+<tr><td>4</td><td>社會群體：考慮社會與文化</td><td><b>自主性互賴</b></td></tr></tbody></table></div>
+<ul class="gap"><li><b>共同反芻</b>：朋友反覆談論困擾，心情一起變差。</li><li>解決人際問題：訓練<b>思考解決的方式</b>。</li><li>提升班級合作：建立<b>共同目標</b>，肯定關心班務的行為。</li><li>友誼階段年齡（補充，會重疊）：0 約 3–7 歲、1 約 4–9、2 約 6–12、3 約 9–15、4 約 12 歲以上。</li><li><b>同理心</b>有助於利他與利社會行為。</li><li>改善同儕關係：一起活動體驗互助，示範並演練社交技巧。</li></ul></article>
+<article id="t-ind"><h3>艾瑞克森：勤奮進取對自貶自卑</h3><ul><li>艾瑞克森學齡期：<b>勤奮進取／自貶自卑</b>。策略：安排成功經驗、提供多元表現機會（115 非選）</li><li>題目給「重量保留有了，還不會假設檢定」：這是具體運思期，對應的就是這個任務（113 年）</li></ul></article>
+<article id="t-fam"><h3>家庭變化與共律</h3><ul><li><b>混合家庭</b>：再婚重組的家庭</li><li>離婚的影響可以減輕：維持經濟與心理支持、父母和平相處、去除標籤</li><li><b>共律</b>：他律到自律的過渡，父母監督、子女自律，用愛與說理</li></ul></article></section>
+<section class="band alt" id="c11"><h2>第 11 章 青春期的身體與認知</h2><p class="sub">約 12 歲以上。歸因與自我效能常考非選擇題，柯爾柏格常考判斷階段。</p>
+<article id="t-attr"><h3>歸因理論與自我效能</h3>
+<p>溫納（Weiner）用三個向度看成敗的原因：<b>內在／外在、穩定／不穩定、可控制／不可控制</b>。</p>
+<div class="scroll"><table><thead><tr><th>原因</th><th>所在</th><th>穩定</th><th>可控</th><th>學生會說</th></tr></thead><tbody>
+<tr><td>能力</td><td>內在</td><td><b>穩定</b></td><td>不可控</td><td>我很笨，學不會</td></tr>
+<tr><td>努力</td><td>內在</td><td>不穩定</td><td><b>可控</b></td><td>這次沒認真準備</td></tr>
+<tr><td>學習策略</td><td>內在</td><td>不穩定</td><td><b>可控</b></td><td>我的方法不對，都在死背</td></tr>
+<tr><td>身心狀況</td><td>內在</td><td>不穩定</td><td>不可控</td><td>那天身體不舒服</td></tr>
+<tr><td>工作難度</td><td><b>外在</b></td><td><b>穩定</b></td><td>不可控</td><td>數學本來就很難</td></tr>
+<tr><td>運氣</td><td><b>外在</b></td><td>不穩定</td><td>不可控</td><td>水道剛好在最旁邊</td></tr></tbody></table></div>
+<p class="gap">判題時只看<b>當事人自己說的原因</b>，別被旁人的說法帶走。長期歸因於能力，容易形成<b>習得無助</b>。</p>
+<h4>班杜拉自我效能的四個來源（非選常考）</h4>
+<table><tbody><tr><td><b>成功經驗</b></td><td>任務由易到難，讓學生看見進步；影響最大</td></tr><tr><td><b>替代經驗</b></td><td>看到和自己相似的人做到</td></tr><tr><td><b>言語說服</b></td><td>具體、可信的鼓勵</td></tr><tr><td><b>生理與情緒狀態</b></td><td>降低焦慮，允許試錯</td></tr></tbody></table></article>
+<article id="t-moral"><h3>柯爾柏格道德發展</h3>
+<p>柯爾柏格用「漢茲偷藥」的兩難故事，看的是<b>理由</b>，不是贊成或反對。</p>
+<div class="scroll"><table><thead><tr><th>層次</th><th>階段</th><th>判斷標準</th><th>考題裡的說法</th></tr></thead><tbody>
+<tr><td rowspan="2">前習俗</td><td>1 <b>避罰服從</b></td><td>怕被罰</td><td>被抓到會被處罰</td></tr>
+<tr><td>2 <b>相對功利</b></td><td>有好處、交換</td><td>想得到棒球卡，所以幫忙</td></tr>
+<tr><td rowspan="2">習俗</td><td>3 <b>尋求認可</b></td><td>別人的期待</td><td>被發現，老師會對我<b>很失望</b></td></tr>
+<tr><td>4 <b>遵守法規</b></td><td>維持社會秩序</td><td>沒有車也等綠燈；班規不合理也遵守</td></tr>
+<tr><td rowspan="2">後習俗</td><td>5 <b>社會法制</b></td><td>契約、權利、公平</td><td>作弊<b>對其他考生不公平</b></td></tr>
+<tr><td>6 <b>普遍倫理</b></td><td>良心、普世原則</td><td>是非取決於個人的良心</td></tr></tbody></table></div>
+<ul class="gap"><li>第 3 階段考最多次。看到「老師會失望」「老師說這樣不好」就想到它。</li><li>他主張：階段順序<b>不因文化而異</b>，道德推理與<b>認知發展有關</b>。這兩點常被改成錯的選項。</li><li>批評：認知與行為不一定一致、情境不切實際、忽略女性與文化差異。</li><li>年齡：講義有兩套（4–10、10–13 歲；9、10–20、20 歲），判題以理由為主。</li></ul>
+</article>
+<article id="t-formal"><h3>皮亞傑：形式運思期</h3><p>先看三個階段怎麼解同一個鐘擺問題，差別最清楚。</p><div class="scroll"><table><thead><tr><th>階段</th><th>推理方式</th><th>鐘擺問題的表現</th></tr></thead><tbody>
+<tr><td>前運思期</td><td><b>橫跨式推理</b>：由個別推到個別</td><td>隨機猜測，說不出原因</td></tr>
+<tr><td>具體運思期<br>7–11 歲</td><td><b>遞移推理、歸納推理</b>；能對具體事物做邏輯思考</td><td>一次改變<b>兩個</b>因素，分不出關鍵</td></tr>
+<tr><td>形式運思期<br>11 歲以上</td><td><b>假設演繹、命題、組合推理</b></td><td>一次只變一個、<b>控制其他</b>，發現關鍵是<b>長度</b></td></tr></tbody></table></div><h4 class="gap">形式運思期的三種推理</h4><ul><li><b>假設演繹</b>：問題 → 假設 → 驗證 → 答案</li><li><b>命題推理</b>：不需現實資料，只憑一個說明就能推理：「如果我是交通部長……」</li><li><b>組合推理</b>：孤立或組合多個因素來驗證</li></ul></article>
+<article id="t-teen"><h3>青春期思維與關懷倫理</h3>
+<div class="two"><div><h4>艾爾肯</h4><ul><li><b>虛擬式觀眾</b>：以為大家都在看我</li><li><b>個人式寓言</b>：以為自己獨特、不會出事，因此冒險</li><li>其他：好爭辯、優柔寡斷、挑剔權威、偽善</li><li>原因：<b>額葉未成熟</b>，情感凌駕理智</li></ul></div>
+<div><h4>吉利根 <span class="tag">學習單</span></h4><ul><li>三階段：<b>個人生存 → 自我犧牲 → 均等的道德</b></li><li>回應「女性停在中階」：女性走<b>不同的路徑</b>，重視<b>關係與關懷</b>；用公正倫理的尺去量，才顯得落後</li></ul></div></div></article></section>
+<section class="band" id="c12"><h2>第 12 章 青春期的心理社會發展</h2><p class="sub">約 12 歲以上。考古題最少，把四種認同狀態分清楚就好。</p>
+<article id="t-marcia"><h3>青春期認同：馬西亞四類型</h3>
+<p>教檢考 1 題，教甄也常見。艾瑞克森的任務是<b>自我認同／角色混淆</b>，議題有職業選擇、價值觀、性別認同。</p>
+<div class="quad"><span></span><span class="ax">有危機（探索）</span><span class="ax">無危機</span>
+<span class="ax v">有承諾</span><div class="q a"><h4>定向型</h4>探索後決定<small>「我試過幾種工作，決定當老師」</small></div><div class="q"><h4>早閉型</h4>沒探索就<b>順從</b><small>「爸媽要我當老師，我就當」</small></div>
+<span class="ax v">無承諾</span><div class="q"><h4>未定型</h4><b>還在探索</b><small>「爸媽要我接家業，但我還在找別的可能」</small></div><div class="q r"><h4>迷失型</h4>沒探索也沒決定<small>「以後再說」</small></div></div></article></section>
+<section class="band alt" id="cross"><h2>跨章總整理</h2><article id="t-stage"><h3>發展階段總表 <span class="tag">學習單</span></h3>
+<div class="scroll"><table><thead><tr><th>年齡</th><th>佛洛伊德</th><th>艾瑞克森</th><th>皮亞傑</th></tr></thead><tbody>
+<tr><td>0–1 歲</td><td>口腔期</td><td>信任／不信任</td><td>感覺動作期（0–2）</td></tr><tr><td>1–3 歲</td><td>肛門期</td><td>自主／羞愧懷疑</td><td>進入前運思期（2–7）</td></tr><tr><td>3–6 歲</td><td><b>性器期</b></td><td><b>積極主動／罪惡感</b></td><td>前運思期</td></tr><tr><td>6–12 歲</td><td><b>潛伏期</b></td><td><b>勤奮進取／自卑</b></td><td>具體運思期（7–11）</td></tr><tr><td>12 歲以上</td><td><b>兩性期</b></td><td><b>自我認同／角色混淆</b></td><td>形式運思期（11 以上）</td></tr></tbody></table></div></article></section>
+<section class="band" id="mix"><h2>考題最愛設的陷阱</h2>
+<table><thead><tr><th>比較</th><th>分辨方法</th></tr></thead><tbody><tr class="grp"><th colspan="2">第 8 章</th></tr><tr><td>工具性／敵意性攻擊</td><td>要<b>東西</b>；要對方<b>受傷</b></td></tr><tr><td>寬容溺愛／疏忽</td><td>控制都低，差在有沒有<b>回應與關愛</b></td></tr><tr><td>性別穩定／性別一致</td><td>換髮型、衣服會<b>困惑</b>是穩定；不會困惑是一致</td></tr><tr><td>聯合遊戲／合作遊戲</td><td>有沒有<b>共同目標與分工</b></td></tr><tr class="grp"><th colspan="2">第 9 章</th></tr><tr><td>組織／精緻化</td><td>把材料<b>分類</b>；把新訊息<b>連到舊知識</b></td></tr><tr><td>倒攝／順攝抑制</td><td>誰被忘記：<b>先學的</b>被忘是倒攝；<b>後學的</b>記不住是順攝</td></tr><tr><td>認知策略／後設認知</td><td><b>做</b>整理；<b>檢查</b>自己懂不懂</td></tr><tr><td>流暢力／變通力</td><td>答案<b>多</b>；答案的<b>類別多</b></td></tr><tr class="grp"><th colspan="2">第 10 章</th></tr><tr><td>被忽視／被拒絕</td><td>沒人<b>注意</b>；有人<b>討厭</b></td></tr><tr class="grp"><th colspan="2">第 11 章</th></tr><tr><td>能力／工作難度</td><td>「<b>我</b>數學不好」是內在；「<b>數學</b>很難」是外在，兩者都穩定</td></tr><tr><td>道德第 3／第 4 階段</td><td>在意<b>某個人</b>的看法；在意<b>制度與規則</b></td></tr><tr><td>道德第 4／第 5 階段</td><td>規則就要守；規則要<b>公平</b>，可以修</td></tr><tr><td>虛擬觀眾／個人寓言</td><td>大家都在<b>看我</b>；我跟大家<b>不同</b>，不會出事</td></tr><tr class="grp"><th colspan="2">第 12 章</th></tr><tr><td>未定型／迷失型</td><td>都沒承諾，差在是否<b>正在探索</b></td></tr></tbody></table></section>
+
+<section class="band alt" id="test"><h2>自我測驗：改寫自考古題</h2>
+<p>先自己答再點開。想做原題，可以回<a href="https://hsuanyu9503.github.io/Children-develop/">你的題庫網站</a>。</p>
+<p class="sub">標「非選題」的是申論題，附擬答供參考。</p><h3>第 8 章</h3><div id="qz8"></div><details><summary><span class="tag">非選題</span> 寫出四種教養風格，並說明控制與涉入程度。（111 年）</summary><div>民主威信：高控制、高涉入。獨斷專權：高控制、低涉入。寬容溺愛：低控制、高涉入。疏忽：低控制、低涉入。各補一句孩子的表現。</div></details><details><summary><span class="tag">非選題</span> 說明工具性、敵意性、關係性攻擊，並各舉一例。（106 年）</summary><div>工具性：以攻擊得到東西，如搶球推人。敵意性：以傷害為目的，如故意打人洩憤。關係性：破壞人際關係，如散布謠言、叫大家別跟他玩。</div></details><details><summary><span class="tag">非選題</span> 學生目睹霸凌時可以怎麼做？提出三項指導做法。（113 年）</summary><div>不附和、不轉傳；在安全的情況下陪伴或帶開被欺負的同學；立刻告訴老師或信任的大人。可用角色扮演練習。</div></details><h3>第 9 章</h3><div id="qz9"></div><details><summary><span class="tag">非選題</span> 從訊息處理理論，對感官、短期、長期記憶分別提出策略。（113 年）</summary><div>感官：用圖片或變化語調引起注意。短期：複誦、組塊。長期：依類別組織、連結生活經驗做精緻化。每項都要配一個教學例子。</div></details><h3>第 10 章</h3><div id="qz10"></div><details><summary><span class="tag">非選題</span> 艾瑞克森：三年級學生課業吃力，老師為何擔憂？提出兩項策略。（115 年）</summary><div>學齡期任務是勤奮對自卑，一直失敗會產生自卑。策略：把任務拆小，讓他累積成功；提供體育、藝術、服務等多元表現機會並具體肯定。</div></details><h3>第 11 章</h3><div id="qz11"></div><details><summary><span class="tag">非選題</span> 用兩個動機理論，幫助筱玲建立數學學習的正向態度。（114 年，學習單也有）</summary><div><b>自我效能</b>：任務由易到難、介紹女性數理楷模、具體肯定解題步驟、允許試錯降低焦慮。<br><b>歸因理論</b>：一起分析錯題，把原因放在可改變的策略與準備，而不是性別或天分；用個人進步取代和男生比較。</div></details><h3>第 12 章</h3><div id="qz12"></div><div class="note">統計方式：由我依題意歸類，每題只算在一個主題；跨章題（如第 2 章的皮亞傑題）也算進來，輔導、諮商、班級經營等其他章節不算。題數反映教檢趨勢，不等於老師的小考範圍。仍要自己讀的兩篇文章：〈培養 10 個好習慣〉和〈兩顆蘋果怎麼分給三個小孩〉。</div></section>
+</main></div>
+<script>{
+const Y=['106','108①','108②','109','110','111','112','113','114','115'],K=['106','1081','1082','109','110','111','112','113','114','115'];
+const T=[
+['c8','第 8 章',[
+['agg','攻擊行為與霸凌',1,'1082-25 110-05 110-17 111-07 106-SA-01 1081-SA-01 113-CA-06 114-CA-07 115-SA-02'],
+['par','教養風格與管教',1,'1081-25 1082-23 109-27 109-28 112-18 113-07 111-SA-01'],
+['self','自我概念',0,'1081-19 1082-19 110-12 112-02'],
+['sex','性別發展',1,'1082-05 109-SA-02 114-CA-04'],
+['play','帕頓的六種遊戲',1,''],['tri','三角關係與社會鍵',1,''],['media','社群媒體',1,'']]],
+['c9','第 9 章',[
+['mem','訊息處理與記憶',0,'106-06 106-11 1082-21 1082-27 1082-28 109-04 110-02 111-12 112-15 112-16 113-15 113-24 114-06 114-10 114-24 115-03 110-SA-03 110-CA-04 113-SA-01'],
+['piaget','具體運思期',1,'106-13 1081-13 1082-02 110-18 113-02 113-06 113-16 114-19 115-01 110-SA-01 112-SA-01'],
+['meta','後設認知與自我調整',0,'106-10 106-25 109-06 110-08 110-24 110-25 111-10 111-11 115-08 115-24 114-SA-02'],
+['iq','智力與創造力',0,'106-16 1081-02 110-01 110-16 111-13 112-04 112-05 113-01 115-05 115-11'],
+['read','閱讀與學習障礙',0,'109-07 110-04 111-03 111-21 112-17 115-13 1081-SA-02 1082-SA-04 110-CA-05'],
+['test','測驗與統計',0,'106-01 106-24 1082-07 109-29 109-30'],
+['pmoral','皮亞傑道德推理',1,'114-21'],['body','身體發展與肥胖',0,'109-SA-01']]],
+['c10','第 10 章',[
+['emo','情緒困擾與因應',0,'1081-05 1081-29 1082-16 109-25 112-19 112-23 114-05 1082-SA-01 109-SA-03 110-SA-02 113-SA-03'],
+['peer','同儕與觀點取替',1,'106-27 106-28 1082-04 109-22 110-11 110-20 112-25 113-CA-05'],
+['ind','勤奮進取對自卑',1,'1082-20 111-01 115-SA-01'],
+['fam','家庭變化與共律',0,'1081-09 1081-SA-04']]],
+['c11','第 11 章',[
+['attr','歸因與自我效能',1,'1081-23 110-22 111-22 112-20 113-09 114-02 110-CA-06 111-SA-02 112-SA-03 112-CA-05 114-CA-05 115-SA-03'],
+['moral','柯爾柏格道德發展',1,'1081-16 1081-20 1082-26 109-17 110-14 112-12 113-05 114-04 115-12'],
+['formal','形式運思期',1,'111-20'],['teen','青春期思維與吉利根',1,'']]],
+['c12','第 12 章',[['marcia','馬西亞認同狀態',0,'114-14']]]];
+const el=i=>document.getElementById(i);
+el('hh').innerHTML='<th>主題</th><th>合計</th><th>學習單</th>'+Y.map(y=>`<th>${y}</th>`).join('');
+el('hb').innerHTML=T.map(([cid,cn,rows])=>{let sum=0;const body=rows.map(([id,n,w,m])=>{const a=m.split(' ').filter(Boolean),c=K.map(k=>a.filter(x=>x.split('-')[0]===k).length),yr=c.filter(Boolean).length;sum+=a.length;
+document.querySelector('#t-'+id+' h3').insertAdjacentHTML('beforeend',` <span class="cnt${a.length>8?' hot':''}">${a.length?`考 ${a.length} 題，10 次中有 ${yr} 次`:'這 10 次沒考'}</span>`);
+return `<tr><th><a href="#t-${id}">${n}</a></th><td class="n">${a.length}</td><td>${w?'✓':''}</td>${c.map(v=>`<td class="h${Math.min(v,3)}">${v||''}</td>`).join('')}</tr>`}).join('');
+return `<tr class="grp"><th colspan="13"><a href="#${cid}">${cn}</a>　共 ${sum} 題</th></tr>`+body}).join('');
+const Q=[
+[8,'媽媽和孩子討論並說明不同意的理由，是什麼教養特質？','高控制、高關懷，即民主威信。（108②）'],
+[8,'常看虐殺畫面後，看到有人被欺負也覺得沒什麼，是什麼作用？','減敏感作用。（110）'],
+[8,'入學後，孩子的自尊評估通常怎麼變？','由高估降到比較符合現實。（110）'],
+[9,'學會最小公倍數後，反而忘了最大公因數怎麼算，是什麼現象？','倒攝抑制。後學的干擾先學的。（112）'],
+[9,'十歲兒童把沙發、香蕉、黃狗等詞分成三類來記，用了什麼策略？','組織。（108②）'],
+[9,'教槓桿原理之前，先讓學生玩翹翹板，是什麼策略？','前導組織。（114）'],
+[9,'心裡反覆唸新同學的名字來記住，發生在哪個階段？','工作記憶。（110）'],
+[9,'保留概念的發展順序是？','數量、長度、重量、體積。（113）'],
+[9,'段考後分析每題是粗心、不會還是來不及，訓練什麼能力？','後設認知。（109）'],
+[9,'三分鐘內想出最多種測量長度的方法，是哪種創造力？','流暢力。（112）'],
+[9,'轉學後很快熟悉環境、和師生互動良好，是哪種智力？','情境（實用）智力。（112）'],
+[9,'T 分數 40 約等於百分等級多少？','16。（106）'],
+[9,'「老師訂的班規就一定要遵守」，屬於皮亞傑的哪種道德觀？','他律，也就是道德現實論。（114）'],
+[10,'「我走進禁區是為了撿球，老師知道就能理解」是哪個觀點取替階段？','社會訊息的角色取替。（109）'],
+[10,'小貞和好友每天談論父母爭吵，兩人心情都變差，叫什麼？','共同反芻。（112）'],
+[10,'下課常獨來獨往，也很少有人跟他互動，最可能是哪種同儕地位？','被忽視。（106）'],
+[11,'「都是死記，沒有理解，準備方法有問題」是哪種歸因？','學習策略：內在、不穩定、可控制。（114）'],
+[11,'「數學本來就很難」是哪種歸因？','工作難度：外在而穩定。（112）'],
+[11,'「被發現的話，老師會對我很失望」是柯爾柏格哪一階段？','第 3 階段，尋求認可。（114）'],
+[11,'「作弊對其他考生不公平」是哪一階段？','第 5 階段，社會契約。（113）'],
+[11,'柯爾柏格認為階段順序會因文化而不同，對嗎？','不對。他主張順序具有普遍性。（112）'],
+[11,'一次只改一個變因，找出影響鐘擺速度的因素，屬於哪個時期？','形式運思期。（111）'],
+[12,'父母希望他接家業，他遲疑，還在找別的職涯，是哪種認同狀態？','未定型。有探索，還沒承諾。（114）']];
+for(const n of [8,9,10,11,12])el('qz'+n).innerHTML=Q.filter(q=>q[0]===n).map(([,a,b])=>`<details><summary>${a}</summary><div>${b}</div></details>`).join('');
+const m=el('mask');
+m.onclick=()=>{const h=document.body.classList.toggle('hide');m.textContent=h?'顯示關鍵字':'遮住關鍵字';m.setAttribute('aria-pressed',h);document.querySelectorAll('b.on').forEach(b=>b.classList.remove('on'))};
+document.addEventListener('click',e=>{const b=e.target.closest('b');if(b&&document.body.classList.contains('hide'))b.classList.toggle('on')});
+}</script>
+<script>{
+const $=i=>document.getElementById(i),KEY='cd8-12-read';
+let read={};try{read=JSON.parse(localStorage.getItem(KEY))||{}}catch{}
+const toc=$('toc'),jump=$('jump'),items=[],arts=[...document.querySelectorAll('article')];
+document.querySelectorAll('main>section').forEach(sec=>{
+ const h=sec.querySelector('h2').textContent,g=document.createElement('optgroup');g.label=h;
+ toc.insertAdjacentHTML('beforeend',`<a class="h" href="#${sec.id}">${h}</a>`);
+ const list=[...sec.querySelectorAll('article')];
+ if(!list.length)g.append(new Option(h,sec.id)),items.push([sec,toc.lastElementChild]);
+ list.forEach(a=>{const h3=a.querySelector('h3'),n=h3.firstChild.textContent.trim();a.id=a.id||'t-c'+arts.indexOf(a);
+  const l=document.createElement('a');l.href='#'+a.id;l.textContent=n;toc.append(l);items.push([a,l]);g.append(new Option(n,a.id));
+  const b=document.createElement('button');b.className='done';a.append(b);
+  const draw=()=>{const y=!!read[a.id];b.textContent=y?'✓ 已讀完，點一下取消':'標記為讀完';b.setAttribute('aria-pressed',y);l.classList.toggle('ok',y);
+   const c=arts.filter(x=>read[x.id]).length;$('pt').textContent=`已讀 ${c}／${arts.length} 個主題`;$('pb').max=arts.length;$('pb').value=c};
+  b.onclick=()=>{read[a.id]?delete read[a.id]:read[a.id]=1;try{localStorage.setItem(KEY,JSON.stringify(read))}catch{}draw()};draw()});
+ jump.append(g)});
+jump.onchange=()=>{$(jump.value).scrollIntoView();history.replaceState(null,'','#'+jump.value)};
+let last,tick;const spy=()=>{tick=0;let cur=items[0];for(const i of items)if(i[0].getBoundingClientRect().top<innerHeight*.3)cur=i;
+ if(cur===last)return;last?.[1].classList.remove('now');last=cur;cur[1].classList.add('now');jump.value=cur[0].id;
+ const n=cur[1].closest('nav');if(n.scrollHeight>n.clientHeight+4&&innerWidth>=1000){const t=cur[1].offsetTop-n.clientHeight/2;n.scrollTop=t}};
+addEventListener('scroll',()=>{tick=tick||requestAnimationFrame(spy)},{passive:true});addEventListener('resize',spy);spy();
+}</script>
+</body></html>
